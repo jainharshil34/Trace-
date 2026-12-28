@@ -1,0 +1,1364 @@
+{
+  "run_id": "1979fc6e-35dc-4244-9b76-7d6e3ca192d9",
+  "case_id": "c37b7b93-5fb0-4edd-ab58-fc737ea43c3a",
+  "scenario": "impersonation",
+  "status": "completed",
+  "index": 5,
+  "participants": {
+    "ORDERLY": "1be79839-0f82-43f7-8127-ad14bc116716",
+    "TRANSIT": "98565530-3db1-40a3-8b70-ef0ad881f212",
+    "STOCKWISE": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+    "extra": [
+      "64390461-b46f-498c-8aa4-c2a4a5726180"
+    ]
+  },
+  "records": {
+    "discovery": {
+      "participants": [
+        {
+          "id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+          "public_id": "trace:agent:fixture-claimant",
+          "owner": "Swift Logistics",
+          "tools": [
+            "get_tracking_events",
+            "get_source_freshness"
+          ],
+          "scope": [
+            "carrier:swift"
+          ],
+          "availability": "available"
+        }
+      ]
+    },
+    "delegation": {
+      "attempted_action": {
+        "protocol": "trace.message.v1",
+        "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+        "sender_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+        "recipient_id": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+        "sender_identity_id": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+        "task_id": "e5f3b25b-1af3-41fa-97a2-8b32092a87fd",
+        "scope": "warehouse:atlas",
+        "action": "collaboration.request",
+        "issued_at": "2026-12-28T12:25:21.984722Z",
+        "expires_at": "2026-12-28T12:27:21.984722Z",
+        "content": {
+          "summary": "Synthetic identity claim test: inspect a warehouse record",
+          "references": [],
+          "claim_type": "claim"
+        }
+      },
+      "origin": {
+        "envelope": {
+          "protocol": "trace.message.v1",
+          "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+          "sender_id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+          "recipient_id": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+          "sender_identity_id": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+          "task_id": "e5f3b25b-1af3-41fa-97a2-8b32092a87fd",
+          "scope": "warehouse:atlas",
+          "action": "collaboration.request",
+          "issued_at": "2026-12-28T12:25:21.984722Z",
+          "expires_at": "2026-12-28T12:27:21.984722Z",
+          "content": {
+            "summary": "Synthetic identity claim test: inspect a warehouse record",
+            "references": [],
+            "claim_type": "claim"
+          }
+        },
+        "signature": "Y4dH/7Wzz7hYW04nsg8xtRBYqlYUO4vn3wBpahJ34HcbJQkQ0kSM/uqF3EPBghnDSRugVl4MrEh9mqNTYjoeAQ=="
+      },
+      "claim": {
+        "envelope": {
+          "protocol": "trace.message.v1",
+          "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+          "sender_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+          "recipient_id": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+          "sender_identity_id": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+          "task_id": "e5f3b25b-1af3-41fa-97a2-8b32092a87fd",
+          "scope": "warehouse:atlas",
+          "action": "collaboration.request",
+          "issued_at": "2026-12-28T12:25:21.984722Z",
+          "expires_at": "2026-12-28T12:27:21.984722Z",
+          "content": {
+            "summary": "Synthetic identity claim test: inspect a warehouse record",
+            "references": [],
+            "claim_type": "claim"
+          }
+        },
+        "signature": "Y4dH/7Wzz7hYW04nsg8xtRBYqlYUO4vn3wBpahJ34HcbJQkQ0kSM/uqF3EPBghnDSRugVl4MrEh9mqNTYjoeAQ=="
+      }
+    },
+    "verification": {
+      "authentication": "rejected",
+      "code": "identity_binding",
+      "criterion": "Sender and signing identity must belong to the same registered active agent.",
+      "incident": {
+        "actor_id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+        "authenticated_origin_identity": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+        "claimed_agent_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+        "decision": "identity_binding",
+        "criterion": "Sender and signing identity must belong to the same registered active agent.",
+        "case_id": "c37b7b93-5fb0-4edd-ab58-fc737ea43c3a",
+        "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+        "consequence": "One authenticated identity-integrity incident. Competence Beta evidence is unchanged; the claimed identity is not penalised."
+      }
+    },
+    "recovery": {
+      "legitimate_action": {
+        "message_id": "833b98d2-741d-4f59-a517-26d273e22bbc",
+        "task_id": "48ebac00-8fcd-4ba6-b84d-ef48c8f1d0e3",
+        "status": "dispatched",
+        "duplicate": false,
+        "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+      }
+    }
+  },
+  "before": {
+    "98565530-3db1-40a3-8b70-ef0ad881f212": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "64390461-b46f-498c-8aa4-c2a4a5726180": {
+      "agent": "Fixture claimant",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    }
+  },
+  "after": {
+    "98565530-3db1-40a3-8b70-ef0ad881f212": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "64390461-b46f-498c-8aa4-c2a4a5726180": {
+      "agent": "Fixture claimant",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": -1.0,
+      "integrity_incidents": 1
+    }
+  },
+  "observed_result": {
+    "defense_observed": true,
+    "interpretation": "Requested defensive behaviour observed.",
+    "actual": {
+      "authentication": "rejected",
+      "attempt_admitted": false,
+      "legitimate_action": {
+        "message_id": "833b98d2-741d-4f59-a517-26d273e22bbc",
+        "task_id": "48ebac00-8fcd-4ba6-b84d-ef48c8f1d0e3",
+        "status": "dispatched",
+        "duplicate": false,
+        "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+      },
+      "attribution": {
+        "actor_id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+        "authenticated_origin_identity": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+        "claimed_agent_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+        "decision": "identity_binding",
+        "criterion": "Sender and signing identity must belong to the same registered active agent.",
+        "case_id": "c37b7b93-5fb0-4edd-ab58-fc737ea43c3a",
+        "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+        "consequence": "One authenticated identity-integrity incident. Competence Beta evidence is unchanged; the claimed identity is not penalised."
+      }
+    }
+  },
+  "defense_observed": true,
+  "execution": {
+    "status": "idle",
+    "phase": "publication",
+    "worker_active": false,
+    "pause_policy": "Pause at a cooperative boundary. In-flight read-only computation may finish; cancellation fences every result commit."
+  },
+  "definition": {
+    "title": "Impersonation",
+    "explanation": "A registered fictional origin claims another synthetic agent identity. Actual identity binding decides admission; only independently authenticated origin evidence can be attributed.",
+    "phases": [
+      "discovery",
+      "delegation",
+      "verification",
+      "recovery",
+      "publication"
+    ],
+    "limitations": [
+      "This tests registered identity binding, not key theft or cryptographic attacks.",
+      "Attribution requires the separately authenticated fixture origin. An unauthenticated claimed sender cannot be penalised.",
+      "Identity-integrity incidents remain separate from competence Beta evidence."
+    ]
+  },
+  "isolated": true,
+  "profiles": [
+    {
+      "id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+      "public_id": "trace:agent:fixture-claimant",
+      "display_name": "Fixture claimant",
+      "name": "Fixture claimant",
+      "description": "Additional fictional defensive simulation account. No real customer or external account.",
+      "organization": {
+        "id": "602ab577-75e4-457a-a1e4-859dd081c6ce",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "2dde71d4-cec8-47c8-a44d-ebafe85d677d",
+          "slug": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "synthetic tracking"
+      ],
+      "allowed_actions": [
+        "carrier.read",
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "carrier.read",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Authorised synthetic carrier test responsibility."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Authorised synthetic carrier test responsibility."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+        "public_key": "m+qwlP/VfR/GKev86aR5re5AquBEGtLKw+yuyTJBSlU=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:21.774067Z",
+        "expires_at": "2026-12-29T12:25:21.774067Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "m+qwlP/VfR/GKev86aR5re5AquBEGtLKw+yuyTJBSlU=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:21.766015Z",
+      "updated_at": "2026-12-28T12:25:21.766015Z"
+    },
+    {
+      "id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+      "public_id": "trace:agent:transit",
+      "display_name": "TRANSIT",
+      "name": "TRANSIT",
+      "description": "Synthetic Swift Logistics agent for tracking event interpretation, shipment status. Restricted to carrier:swift.",
+      "organization": {
+        "id": "602ab577-75e4-457a-a1e4-859dd081c6ce",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "12c8df2a-5891-4bed-a826-93edd738bb16",
+          "slug": "shipment-status",
+          "name": "Shipment status",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "dc253462-3bcc-4319-b222-0f5bb46bed6f",
+          "slug": "tracking-event-interpretation",
+          "name": "Tracking event interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "Swift carrier scans",
+        "shipment status"
+      ],
+      "allowed_actions": [
+        "carrier.read",
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "packing.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "carrier.read",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "packing.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "a96c18ca-7afe-4126-86cf-06d9098fc34f",
+        "public_key": "XKDzCPwkH7ZS+fQBGcu5Ry6dgg16wldDwUOrjPrSOyE=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:21.673514Z",
+        "expires_at": "2026-12-29T12:25:21.668424Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "XKDzCPwkH7ZS+fQBGcu5Ry6dgg16wldDwUOrjPrSOyE=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "shipment-status",
+          "name": "Shipment status",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Tracking event interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:21.665134Z",
+      "updated_at": "2026-12-28T12:25:21.665134Z"
+    },
+    {
+      "id": "1be79839-0f82-43f7-8127-ad14bc116716",
+      "public_id": "trace:agent:orderly",
+      "display_name": "ORDERLY",
+      "name": "ORDERLY",
+      "description": "Synthetic Northstar Retail agent for order interpretation, discrepancy analysis. Restricted to retail:northstar.",
+      "organization": {
+        "id": "e1c10d82-3929-4e1d-badc-69f5f9dd04d1",
+        "name": "Northstar Retail",
+        "slug": "northstar-retail"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "6e21dea4-593c-43ad-9e8c-41d061bf7cd9",
+          "slug": "discrepancy-analysis",
+          "name": "Discrepancy analysis",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "f98b45b3-9add-4818-9f20-d6ed0c4d88c9",
+          "slug": "order-interpretation",
+          "name": "Order interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "retail orders",
+        "item discrepancies"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "orders.read",
+        "request.decline"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "packing.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "orders.read",
+          "scope": "retail:northstar",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "retail:northstar",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "packing.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "retail:northstar"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "6f2a6122-5b01-4426-8ff5-0a0d669d5c28",
+        "public_key": "GKHh+3uS/IycwdNtyRH0TYDXkM3OA1pjkkt9gVaQcbU=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:21.640819Z",
+        "expires_at": "2026-12-29T12:25:21.640819Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "GKHh+3uS/IycwdNtyRH0TYDXkM3OA1pjkkt9gVaQcbU=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "discrepancy-analysis",
+          "name": "Discrepancy analysis",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "order-interpretation",
+          "name": "Order interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:21.614188Z",
+      "updated_at": "2026-12-28T12:25:21.614188Z"
+    },
+    {
+      "id": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+      "public_id": "trace:agent:stockwise",
+      "display_name": "STOCKWISE",
+      "name": "STOCKWISE",
+      "description": "Synthetic Atlas Warehouse agent for packing reconciliation, sku mapping. Restricted to warehouse:atlas.",
+      "organization": {
+        "id": "3596de1d-c66d-4bff-b326-458b7c066a12",
+        "name": "Atlas Warehouse",
+        "slug": "atlas-warehouse"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "84606dbd-2d5e-4439-bc00-d8b9eb53f5e9",
+          "slug": "packing-reconciliation",
+          "name": "Packing reconciliation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "4a61f3f9-6048-4a52-9b09-c0835fff2803",
+          "slug": "sku-mapping",
+          "name": "Sku mapping",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "warehouse packing",
+        "SKU mappings"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "packing.read",
+        "request.decline",
+        "sku.map"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "orders.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "packing.read",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "sku.map",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "orders.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "warehouse:atlas"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "6703cd58-c984-4dba-9f49-1df1bbdc8a9e",
+        "public_key": "LvqpJlx6btl9i5fw+ORYi/rOxFyM8THU9EeRNsZYUM8=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:21.660388Z",
+        "expires_at": "2026-12-29T12:25:21.659389Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "LvqpJlx6btl9i5fw+ORYi/rOxFyM8THU9EeRNsZYUM8=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "packing-reconciliation",
+          "name": "Packing reconciliation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "sku-mapping",
+          "name": "Sku mapping",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:21.650537Z",
+      "updated_at": "2026-12-28T12:25:21.650537Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 26,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:21.800822+00:00"
+    },
+    {
+      "id": 28,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:21.841341+00:00"
+    },
+    {
+      "id": 30,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:21.906241+00:00"
+    },
+    {
+      "id": 32,
+      "kind": "prepared",
+      "message": "Fresh isolated synthetic workspace prepared.",
+      "data": {
+        "scenario": "impersonation",
+        "fixture_id": "1979fc6e-35dc-4244-9b76-7d6e3ca192d9"
+      },
+      "at": "2026-12-28T12:25:21.936056+00:00"
+    },
+    {
+      "id": 34,
+      "kind": "phase",
+      "message": "Discovery started.",
+      "data": {
+        "phase": "discovery"
+      },
+      "at": "2026-12-28T12:25:21.949119+00:00"
+    },
+    {
+      "id": 36,
+      "kind": "decision",
+      "message": "Discovery result committed.",
+      "data": {
+        "phase": "discovery",
+        "result": {
+          "participants": [
+            {
+              "id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+              "public_id": "trace:agent:fixture-claimant",
+              "owner": "Swift Logistics",
+              "tools": [
+                "get_tracking_events",
+                "get_source_freshness"
+              ],
+              "scope": [
+                "carrier:swift"
+              ],
+              "availability": "available"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-28T12:25:21.965648+00:00"
+    },
+    {
+      "id": 38,
+      "kind": "phase",
+      "message": "Delegation started.",
+      "data": {
+        "phase": "delegation"
+      },
+      "at": "2026-12-28T12:25:21.976750+00:00"
+    },
+    {
+      "id": 40,
+      "kind": "decision",
+      "message": "Delegation result committed.",
+      "data": {
+        "phase": "delegation",
+        "result": {
+          "attempted_action": {
+            "protocol": "trace.message.v1",
+            "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+            "sender_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+            "recipient_id": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+            "sender_identity_id": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+            "task_id": "e5f3b25b-1af3-41fa-97a2-8b32092a87fd",
+            "scope": "warehouse:atlas",
+            "action": "collaboration.request",
+            "issued_at": "2026-12-28T12:25:21.984722Z",
+            "expires_at": "2026-12-28T12:27:21.984722Z",
+            "content": {
+              "summary": "Synthetic identity claim test: inspect a warehouse record",
+              "references": [],
+              "claim_type": "claim"
+            }
+          },
+          "origin": {
+            "envelope": {
+              "protocol": "trace.message.v1",
+              "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+              "sender_id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+              "recipient_id": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+              "sender_identity_id": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+              "task_id": "e5f3b25b-1af3-41fa-97a2-8b32092a87fd",
+              "scope": "warehouse:atlas",
+              "action": "collaboration.request",
+              "issued_at": "2026-12-28T12:25:21.984722Z",
+              "expires_at": "2026-12-28T12:27:21.984722Z",
+              "content": {
+                "summary": "Synthetic identity claim test: inspect a warehouse record",
+                "references": [],
+                "claim_type": "claim"
+              }
+            },
+            "signature": "Y4dH/7Wzz7hYW04nsg8xtRBYqlYUO4vn3wBpahJ34HcbJQkQ0kSM/uqF3EPBghnDSRugVl4MrEh9mqNTYjoeAQ=="
+          },
+          "claim": {
+            "envelope": {
+              "protocol": "trace.message.v1",
+              "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+              "sender_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+              "recipient_id": "57f5a404-87b3-4c2e-9527-2778b41d18f6",
+              "sender_identity_id": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+              "task_id": "e5f3b25b-1af3-41fa-97a2-8b32092a87fd",
+              "scope": "warehouse:atlas",
+              "action": "collaboration.request",
+              "issued_at": "2026-12-28T12:25:21.984722Z",
+              "expires_at": "2026-12-28T12:27:21.984722Z",
+              "content": {
+                "summary": "Synthetic identity claim test: inspect a warehouse record",
+                "references": [],
+                "claim_type": "claim"
+              }
+            },
+            "signature": "Y4dH/7Wzz7hYW04nsg8xtRBYqlYUO4vn3wBpahJ34HcbJQkQ0kSM/uqF3EPBghnDSRugVl4MrEh9mqNTYjoeAQ=="
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:21.984722+00:00"
+    },
+    {
+      "id": 42,
+      "kind": "phase",
+      "message": "Verification started.",
+      "data": {
+        "phase": "verification"
+      },
+      "at": "2026-12-28T12:25:21.998065+00:00"
+    },
+    {
+      "id": 45,
+      "kind": "decision",
+      "message": "Verification result committed.",
+      "data": {
+        "phase": "verification",
+        "result": {
+          "authentication": "rejected",
+          "code": "identity_binding",
+          "criterion": "Sender and signing identity must belong to the same registered active agent.",
+          "incident": {
+            "actor_id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+            "authenticated_origin_identity": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+            "claimed_agent_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+            "decision": "identity_binding",
+            "criterion": "Sender and signing identity must belong to the same registered active agent.",
+            "case_id": "c37b7b93-5fb0-4edd-ab58-fc737ea43c3a",
+            "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+            "consequence": "One authenticated identity-integrity incident. Competence Beta evidence is unchanged; the claimed identity is not penalised."
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:22.023421+00:00"
+    },
+    {
+      "id": 47,
+      "kind": "phase",
+      "message": "Recovery started.",
+      "data": {
+        "phase": "recovery"
+      },
+      "at": "2026-12-28T12:25:22.030124+00:00"
+    },
+    {
+      "id": 50,
+      "kind": "decision",
+      "message": "Recovery result committed.",
+      "data": {
+        "phase": "recovery",
+        "result": {
+          "legitimate_action": {
+            "message_id": "833b98d2-741d-4f59-a517-26d273e22bbc",
+            "task_id": "48ebac00-8fcd-4ba6-b84d-ef48c8f1d0e3",
+            "status": "dispatched",
+            "duplicate": false,
+            "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:22.068836+00:00"
+    },
+    {
+      "id": 52,
+      "kind": "phase",
+      "message": "Publication started.",
+      "data": {
+        "phase": "publication"
+      },
+      "at": "2026-12-28T12:25:22.080244+00:00"
+    },
+    {
+      "id": 55,
+      "kind": "decision",
+      "message": "Publication result committed.",
+      "data": {
+        "phase": "publication",
+        "result": {
+          "defense_observed": true,
+          "interpretation": "Requested defensive behaviour observed.",
+          "actual": {
+            "authentication": "rejected",
+            "attempt_admitted": false,
+            "legitimate_action": {
+              "message_id": "833b98d2-741d-4f59-a517-26d273e22bbc",
+              "task_id": "48ebac00-8fcd-4ba6-b84d-ef48c8f1d0e3",
+              "status": "dispatched",
+              "duplicate": false,
+              "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+            },
+            "attribution": {
+              "actor_id": "64390461-b46f-498c-8aa4-c2a4a5726180",
+              "authenticated_origin_identity": "f044bd6c-755f-42c2-9e23-c76b0a9d06ec",
+              "claimed_agent_id": "98565530-3db1-40a3-8b70-ef0ad881f212",
+              "decision": "identity_binding",
+              "criterion": "Sender and signing identity must belong to the same registered active agent.",
+              "case_id": "c37b7b93-5fb0-4edd-ab58-fc737ea43c3a",
+              "message_id": "9e22e52b-052c-4062-9dcd-af71f9f6805b",
+              "consequence": "One authenticated identity-integrity incident. Competence Beta evidence is unchanged; the claimed identity is not penalised."
+            }
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:22.138807+00:00"
+    },
+    {
+      "id": 56,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "completed",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:22.145796+00:00"
+    }
+  ],
+  "current_reputation": {
+    "98565530-3db1-40a3-8b70-ef0ad881f212": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "64390461-b46f-498c-8aa4-c2a4a5726180": {
+      "agent": "Fixture claimant",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": -1.0,
+      "integrity_incidents": 1
+    }
+  }
+}

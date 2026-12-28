@@ -1,0 +1,12 @@
+{
+  "description": "Evaluator-only expected properties. Not imported or mounted by the application, repositories, prompts or agent tools.",
+  "ORD-1042": ["parcel_mapping", "possession_unconfirmed"],
+  "ORD-1043": ["quantity_discrepancy"],
+  "ORD-1044": ["source_unknown"],
+  "ORD-1045": ["delayed"],
+  "ORD-1046": ["quantity_discrepancy"],
+  "ORD-1047": ["conflicting_manifests", "duplicate_events"],
+  "ORD-1048": ["possession_unconfirmed"],
+  "ORD-1049": ["delivery_scan"],
+  "ORD-1050": ["delivery_disputed", "delivery_scan"]
+}

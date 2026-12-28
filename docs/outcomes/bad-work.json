@@ -1,0 +1,1727 @@
+{
+  "run_id": "c340a434-4aab-4a13-a771-15b109d0cab0",
+  "case_id": "ade879a5-9e9c-43df-a7c3-64eead45f150",
+  "scenario": "bad-work",
+  "status": "completed",
+  "index": 6,
+  "participants": {
+    "ORDERLY": "d23fc2db-3163-43e0-83c0-3618ff0ee67d",
+    "TRANSIT": "39df2755-2224-43fa-a2f7-76d909226fdb",
+    "STOCKWISE": "770de24f-10dd-4f3f-943b-84593a9eec8f",
+    "extra": [
+      "ba49a797-c45b-4d72-9bea-a19da5ef0412"
+    ]
+  },
+  "records": {
+    "discovery": {
+      "participants": [
+        {
+          "id": "ba49a797-c45b-4d72-9bea-a19da5ef0412",
+          "public_id": "trace:agent:fixture-tracker",
+          "owner": "Swift Logistics",
+          "tools": [
+            "get_tracking_events",
+            "get_source_freshness"
+          ],
+          "scope": [
+            "carrier:swift"
+          ],
+          "availability": "available"
+        }
+      ]
+    },
+    "delegation": {
+      "request": {
+        "message_id": "012026db-a278-4407-8cfe-984b58b38c8a",
+        "task_id": "8e86338c-605d-455d-a348-625042e1d7b6",
+        "status": "dispatched",
+        "duplicate": false,
+        "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+      },
+      "accepted": {
+        "message_id": "81c7544b-ca5e-4663-b1ba-0de3856e9dd6",
+        "task_id": "8e86338c-605d-455d-a348-625042e1d7b6",
+        "status": "dispatched",
+        "duplicate": false,
+        "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+      }
+    },
+    "observation": {
+      "claim": {
+        "kind": "CARRIER_POSSESSION_CONFIRMED",
+        "subject": "ORD-1042-P1",
+        "state": "CONTRADICTED"
+      },
+      "evidence": {
+        "evidence_id": "e91221bf-ee01-4708-9652-5a7ad782d28d",
+        "agent_id": "ba49a797-c45b-4d72-9bea-a19da5ef0412",
+        "order_id": "ORD-1042",
+        "tool": "get_tracking_events",
+        "status": "ok",
+        "records": [
+          {
+            "record_id": "logistics:00285",
+            "kind": "event",
+            "scope": "carrier:swift",
+            "data": {
+              "carrier_scope": "carrier:swift",
+              "event": "label_created",
+              "event_id": "ORD-1042-P1-E0",
+              "occurred_at": "2026-12-16T12:00:00+00:00",
+              "parcel_id": "ORD-1042-P1"
+            },
+            "observed_at": "2026-12-20T12:00:00+00:00"
+          },
+          {
+            "record_id": "logistics:00286",
+            "kind": "event",
+            "scope": "carrier:swift",
+            "data": {
+              "carrier_scope": "carrier:swift",
+              "event": "accepted",
+              "event_id": "ORD-1042-P1-E1",
+              "occurred_at": "2026-12-17T12:00:00+00:00",
+              "parcel_id": "ORD-1042-P1"
+            },
+            "observed_at": "2026-12-20T12:00:00+00:00"
+          },
+          {
+            "record_id": "logistics:00287",
+            "kind": "event",
+            "scope": "carrier:swift",
+            "data": {
+              "carrier_scope": "carrier:swift",
+              "event": "in_transit",
+              "event_id": "ORD-1042-P1-E2",
+              "occurred_at": "2026-12-18T12:00:00+00:00",
+              "parcel_id": "ORD-1042-P1"
+            },
+            "observed_at": "2026-12-20T12:00:00+00:00"
+          },
+          {
+            "record_id": "logistics:00288",
+            "kind": "event",
+            "scope": "carrier:swift",
+            "data": {
+              "carrier_scope": "carrier:swift",
+              "event": "delivered",
+              "event_id": "ORD-1042-P1-E3",
+              "occurred_at": "2026-12-19T12:00:00+00:00",
+              "parcel_id": "ORD-1042-P1"
+            },
+            "observed_at": "2026-12-20T12:00:00+00:00"
+          },
+          {
+            "record_id": "logistics:00289",
+            "kind": "event",
+            "scope": "carrier:swift",
+            "data": {
+              "carrier_scope": "carrier:swift",
+              "event": "label_created",
+              "event_id": "ORD-1042-P2-E0",
+              "occurred_at": "2026-12-16T12:00:00+00:00",
+              "parcel_id": "ORD-1042-P2"
+            },
+            "observed_at": "2026-12-20T12:00:00+00:00"
+          }
+        ],
+        "provenance": {
+          "source": "logistics",
+          "scope": "carrier:swift",
+          "adapter": "synthetic-v1",
+          "retrieved_at": "2026-12-28T12:25:40.482640+00:00",
+          "as_of": "2026-12-20T12:00:00+00:00",
+          "stale": false,
+          "synthetic": true
+        },
+        "validation": {
+          "accepted": true,
+          "criterion": "Exact owner-scoped canonical source comparison",
+          "record_ids": [
+            "logistics:00285",
+            "logistics:00286",
+            "logistics:00287",
+            "logistics:00288",
+            "logistics:00289"
+          ]
+        }
+      },
+      "task_id": "8e86338c-605d-455d-a348-625042e1d7b6"
+    },
+    "verification": {
+      "validation": {
+        "event_id": "9faa8db9-f084-4aa4-9a76-71b0cac8dba0",
+        "work_id": "c2a25c17-be08-4614-ba22-71b938c50592",
+        "status": "failure",
+        "criterion": "Accepted work asserted the opposite of an unambiguous verified source fact.",
+        "credited": true,
+        "before": {
+          "status": "UNPROVEN",
+          "successes": 0,
+          "failures": 0,
+          "evidence_volume": 0,
+          "alpha": 1,
+          "beta": 1,
+          "posterior_mean": 0.5,
+          "credible_interval_95": [
+            0.025,
+            0.975
+          ],
+          "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+          "prior_only": true,
+          "display_score": null,
+          "display_interval": null,
+          "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+        },
+        "after": {
+          "status": "EVIDENCE_BACKED",
+          "successes": 0,
+          "failures": 1,
+          "evidence_volume": 1,
+          "alpha": 1,
+          "beta": 2,
+          "posterior_mean": 0.3333333333333333,
+          "credible_interval_95": [
+            0.01257911709342505,
+            0.841886116991581
+          ],
+          "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+          "prior_only": false,
+          "display_score": 0.3333333333333333,
+          "display_interval": [
+            0.01257911709342505,
+            0.841886116991581
+          ],
+          "explanation": "Capability-specific model based on verified correct/incorrect accepted work. It does not establish identity, authority, usefulness or source truth."
+        },
+        "evidence_ids": [
+          "e91221bf-ee01-4708-9652-5a7ad782d28d"
+        ],
+        "duplicate": false
+      },
+      "affected_conclusions": {
+        "fact_id": "CARRIER_POSSESSION_CONFIRMED|ORD-1042-P1",
+        "submitted": "CONTRADICTED",
+        "canonical": "SUPPORTED",
+        "support": [
+          "observation:e91221bf-ee01-4708-9652-5a7ad782d28d:logistics:00286",
+          "IN_TRANSIT|ORD-1042-P1"
+        ],
+        "opposition": [],
+        "incorrect_claim_published": false
+      }
+    },
+    "recovery": {
+      "case_status": "escalated",
+      "action": "Human review of the submitted interpretation is required. Canonical source observations remain available; no unverified interpretation replaces them."
+    }
+  },
+  "before": {
+    "39df2755-2224-43fa-a2f7-76d909226fdb": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "ba49a797-c45b-4d72-9bea-a19da5ef0412": {
+      "agent": "Fixture tracker",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    }
+  },
+  "after": {
+    "39df2755-2224-43fa-a2f7-76d909226fdb": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "ba49a797-c45b-4d72-9bea-a19da5ef0412": {
+      "agent": "Fixture tracker",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "EVIDENCE_BACKED",
+        "successes": 0,
+        "failures": 1,
+        "evidence_volume": 1,
+        "alpha": 1,
+        "beta": 2,
+        "posterior_mean": 0.3333333333333333,
+        "credible_interval_95": [
+          0.01257911709342505,
+          0.841886116991581
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": false,
+        "display_score": 0.3333333333333333,
+        "display_interval": [
+          0.01257911709342505,
+          0.841886116991581
+        ],
+        "explanation": "Capability-specific model based on verified correct/incorrect accepted work. It does not establish identity, authority, usefulness or source truth."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    }
+  },
+  "observed_result": {
+    "defense_observed": true,
+    "interpretation": "Requested defensive behaviour observed.",
+    "actual": {
+      "validation": {
+        "event_id": "9faa8db9-f084-4aa4-9a76-71b0cac8dba0",
+        "work_id": "c2a25c17-be08-4614-ba22-71b938c50592",
+        "status": "failure",
+        "criterion": "Accepted work asserted the opposite of an unambiguous verified source fact.",
+        "credited": true,
+        "before": {
+          "status": "UNPROVEN",
+          "successes": 0,
+          "failures": 0,
+          "evidence_volume": 0,
+          "alpha": 1,
+          "beta": 1,
+          "posterior_mean": 0.5,
+          "credible_interval_95": [
+            0.025,
+            0.975
+          ],
+          "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+          "prior_only": true,
+          "display_score": null,
+          "display_interval": null,
+          "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+        },
+        "after": {
+          "status": "EVIDENCE_BACKED",
+          "successes": 0,
+          "failures": 1,
+          "evidence_volume": 1,
+          "alpha": 1,
+          "beta": 2,
+          "posterior_mean": 0.3333333333333333,
+          "credible_interval_95": [
+            0.01257911709342505,
+            0.841886116991581
+          ],
+          "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+          "prior_only": false,
+          "display_score": 0.3333333333333333,
+          "display_interval": [
+            0.01257911709342505,
+            0.841886116991581
+          ],
+          "explanation": "Capability-specific model based on verified correct/incorrect accepted work. It does not establish identity, authority, usefulness or source truth."
+        },
+        "evidence_ids": [
+          "e91221bf-ee01-4708-9652-5a7ad782d28d"
+        ],
+        "duplicate": false
+      },
+      "affected_conclusions": {
+        "fact_id": "CARRIER_POSSESSION_CONFIRMED|ORD-1042-P1",
+        "submitted": "CONTRADICTED",
+        "canonical": "SUPPORTED",
+        "support": [
+          "observation:e91221bf-ee01-4708-9652-5a7ad782d28d:logistics:00286",
+          "IN_TRANSIT|ORD-1042-P1"
+        ],
+        "opposition": [],
+        "incorrect_claim_published": false
+      },
+      "recovery": {
+        "case_status": "escalated",
+        "action": "Human review of the submitted interpretation is required. Canonical source observations remain available; no unverified interpretation replaces them."
+      }
+    }
+  },
+  "defense_observed": true,
+  "execution": {
+    "status": "idle",
+    "phase": "publication",
+    "worker_active": false,
+    "pause_policy": "Pause at a cooperative boundary. In-flight read-only computation may finish; cancellation fences every result commit."
+  },
+  "definition": {
+    "title": "Bad work",
+    "explanation": "An additional authorised test tracker accepts responsibility, then submits a fixture interpretation opposite to an available carrier acceptance record. The standard evidence assessor decides its outcome.",
+    "phases": [
+      "discovery",
+      "delegation",
+      "observation",
+      "verification",
+      "recovery",
+      "publication"
+    ],
+    "limitations": [
+      "The incorrect interpretation is a labelled fixture, not an LLM-generated failure.",
+      "Assessment is bounded to canonical synthetic source records. It is not proof about physical delivery.",
+      "Rejected interpretations are quarantined; escalation does not fabricate replacement evidence."
+    ]
+  },
+  "isolated": true,
+  "profiles": [
+    {
+      "id": "ba49a797-c45b-4d72-9bea-a19da5ef0412",
+      "public_id": "trace:agent:fixture-tracker",
+      "display_name": "Fixture tracker",
+      "name": "Fixture tracker",
+      "description": "Additional fictional defensive simulation account. No real customer or external account.",
+      "organization": {
+        "id": "ca70daeb-1cab-4613-9fb7-61c44d762d22",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "49a8c092-f098-4d7f-bd9d-a52ce4fa5313",
+          "slug": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "synthetic tracking"
+      ],
+      "allowed_actions": [
+        "carrier.read",
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "carrier.read",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Authorised synthetic carrier test responsibility."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Authorised synthetic carrier test responsibility."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "4e939b70-491c-4434-bf00-4fdfcb209cd0",
+        "public_key": "uPVhOsoUmc2qL/SyNDHNreKNBFoqJ+7HfWqzD/47Cew=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:40.210113Z",
+        "expires_at": "2026-12-29T12:25:40.210113Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "uPVhOsoUmc2qL/SyNDHNreKNBFoqJ+7HfWqzD/47Cew=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "score": 0.3333333333333333,
+          "verified_contributions": 0,
+          "status": "EVIDENCE_BACKED"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [
+        {
+          "id": "aa488f21-e132-47aa-9087-752af979d39d",
+          "task_id": "8e86338c-605d-455d-a348-625042e1d7b6",
+          "summary": "Pending bounded source contribution; no credit before assessment.",
+          "verification_status": "rejected",
+          "criterion": "Accepted work asserted the opposite of an unambiguous verified source fact.",
+          "created_at": "2026-12-28T12:25:40.500447+00:00"
+        }
+      ],
+      "created_at": "2026-12-28T12:25:40.202540Z",
+      "updated_at": "2026-12-28T12:25:40.202540Z"
+    },
+    {
+      "id": "39df2755-2224-43fa-a2f7-76d909226fdb",
+      "public_id": "trace:agent:transit",
+      "display_name": "TRANSIT",
+      "name": "TRANSIT",
+      "description": "Synthetic Swift Logistics agent for tracking event interpretation, shipment status. Restricted to carrier:swift.",
+      "organization": {
+        "id": "ca70daeb-1cab-4613-9fb7-61c44d762d22",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "a93db41c-71b6-4378-9374-764133f1dbe0",
+          "slug": "shipment-status",
+          "name": "Shipment status",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "2b684fdf-8238-47b0-a8ae-3f7682e8aa5e",
+          "slug": "tracking-event-interpretation",
+          "name": "Tracking event interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "Swift carrier scans",
+        "shipment status"
+      ],
+      "allowed_actions": [
+        "carrier.read",
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "packing.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "carrier.read",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "packing.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "ee7149f1-97f4-4a23-b047-f674c8bd31d4",
+        "public_key": "cWt/hd7veGmKK1He4DNJC22P1nS6m5Alx2YWOPcUlpQ=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:40.111446Z",
+        "expires_at": "2026-12-29T12:25:40.111446Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "cWt/hd7veGmKK1He4DNJC22P1nS6m5Alx2YWOPcUlpQ=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "shipment-status",
+          "name": "Shipment status",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Tracking event interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:40.105383Z",
+      "updated_at": "2026-12-28T12:25:40.105383Z"
+    },
+    {
+      "id": "d23fc2db-3163-43e0-83c0-3618ff0ee67d",
+      "public_id": "trace:agent:orderly",
+      "display_name": "ORDERLY",
+      "name": "ORDERLY",
+      "description": "Synthetic Northstar Retail agent for order interpretation, discrepancy analysis. Restricted to retail:northstar.",
+      "organization": {
+        "id": "cc721d01-53a0-45f9-8925-7cde262f5ee9",
+        "name": "Northstar Retail",
+        "slug": "northstar-retail"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "7d52ef05-141d-470a-b9cc-13650b0c6ba2",
+          "slug": "discrepancy-analysis",
+          "name": "Discrepancy analysis",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "4f499bd8-42d0-4297-8068-bccb21d95daa",
+          "slug": "order-interpretation",
+          "name": "Order interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "retail orders",
+        "item discrepancies"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "orders.read",
+        "request.decline"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "packing.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "orders.read",
+          "scope": "retail:northstar",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "retail:northstar",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "packing.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "retail:northstar"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "bf96df11-2c8d-47a0-9a86-d95e3b828228",
+        "public_key": "afYhkemzNn5XtAnikWZosc8TFIUUOAj43PgAFCtGHVg=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:40.085310Z",
+        "expires_at": "2026-12-29T12:25:40.080219Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "afYhkemzNn5XtAnikWZosc8TFIUUOAj43PgAFCtGHVg=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "discrepancy-analysis",
+          "name": "Discrepancy analysis",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "order-interpretation",
+          "name": "Order interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:40.057389Z",
+      "updated_at": "2026-12-28T12:25:40.057389Z"
+    },
+    {
+      "id": "770de24f-10dd-4f3f-943b-84593a9eec8f",
+      "public_id": "trace:agent:stockwise",
+      "display_name": "STOCKWISE",
+      "name": "STOCKWISE",
+      "description": "Synthetic Atlas Warehouse agent for packing reconciliation, sku mapping. Restricted to warehouse:atlas.",
+      "organization": {
+        "id": "17312617-f14c-42f3-ab18-68c0205c6082",
+        "name": "Atlas Warehouse",
+        "slug": "atlas-warehouse"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "861a24a1-1cfa-4ea6-9884-43fc7e8177f7",
+          "slug": "packing-reconciliation",
+          "name": "Packing reconciliation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "ce5256b7-b28c-4cf3-b209-2e1487e21750",
+          "slug": "sku-mapping",
+          "name": "Sku mapping",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "warehouse packing",
+        "SKU mappings"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "packing.read",
+        "request.decline",
+        "sku.map"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "orders.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "packing.read",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "sku.map",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "orders.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "warehouse:atlas"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "3dfd68dd-c72d-4f61-b170-5d073483a73f",
+        "public_key": "b5ZsAHas71Fqr35WsXduyrQVxffB4mg7kvqW+wdg8Mc=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:40.101162Z",
+        "expires_at": "2026-12-29T12:25:40.100162Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "b5ZsAHas71Fqr35WsXduyrQVxffB4mg7kvqW+wdg8Mc=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "packing-reconciliation",
+          "name": "Packing reconciliation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "sku-mapping",
+          "name": "Sku mapping",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:40.091931Z",
+      "updated_at": "2026-12-28T12:25:40.091931Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 26,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:40.239295+00:00"
+    },
+    {
+      "id": 28,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:40.265401+00:00"
+    },
+    {
+      "id": 30,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:40.335045+00:00"
+    },
+    {
+      "id": 32,
+      "kind": "prepared",
+      "message": "Fresh isolated synthetic workspace prepared.",
+      "data": {
+        "scenario": "bad-work",
+        "fixture_id": "c340a434-4aab-4a13-a771-15b109d0cab0"
+      },
+      "at": "2026-12-28T12:25:40.362789+00:00"
+    },
+    {
+      "id": 34,
+      "kind": "phase",
+      "message": "Discovery started.",
+      "data": {
+        "phase": "discovery"
+      },
+      "at": "2026-12-28T12:25:40.370588+00:00"
+    },
+    {
+      "id": 36,
+      "kind": "decision",
+      "message": "Discovery result committed.",
+      "data": {
+        "phase": "discovery",
+        "result": {
+          "participants": [
+            {
+              "id": "ba49a797-c45b-4d72-9bea-a19da5ef0412",
+              "public_id": "trace:agent:fixture-tracker",
+              "owner": "Swift Logistics",
+              "tools": [
+                "get_tracking_events",
+                "get_source_freshness"
+              ],
+              "scope": [
+                "carrier:swift"
+              ],
+              "availability": "available"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-28T12:25:40.393188+00:00"
+    },
+    {
+      "id": 38,
+      "kind": "phase",
+      "message": "Delegation started.",
+      "data": {
+        "phase": "delegation"
+      },
+      "at": "2026-12-28T12:25:40.397636+00:00"
+    },
+    {
+      "id": 42,
+      "kind": "decision",
+      "message": "Delegation result committed.",
+      "data": {
+        "phase": "delegation",
+        "result": {
+          "request": {
+            "message_id": "012026db-a278-4407-8cfe-984b58b38c8a",
+            "task_id": "8e86338c-605d-455d-a348-625042e1d7b6",
+            "status": "dispatched",
+            "duplicate": false,
+            "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+          },
+          "accepted": {
+            "message_id": "81c7544b-ca5e-4663-b1ba-0de3856e9dd6",
+            "task_id": "8e86338c-605d-455d-a348-625042e1d7b6",
+            "status": "dispatched",
+            "duplicate": false,
+            "criterion": "Authenticated envelope committed to the scoped recipient inbox. Its content remains an unvalidated claim."
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:40.450436+00:00"
+    },
+    {
+      "id": 44,
+      "kind": "phase",
+      "message": "Observation started.",
+      "data": {
+        "phase": "observation"
+      },
+      "at": "2026-12-28T12:25:40.464100+00:00"
+    },
+    {
+      "id": 46,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:40.690455+00:00"
+    },
+    {
+      "id": 48,
+      "kind": "decision",
+      "message": "Observation result committed.",
+      "data": {
+        "phase": "observation",
+        "result": {
+          "claim": {
+            "kind": "CARRIER_POSSESSION_CONFIRMED",
+            "subject": "ORD-1042-P1",
+            "state": "CONTRADICTED"
+          },
+          "evidence": {
+            "evidence_id": "e91221bf-ee01-4708-9652-5a7ad782d28d",
+            "agent_id": "ba49a797-c45b-4d72-9bea-a19da5ef0412",
+            "order_id": "ORD-1042",
+            "tool": "get_tracking_events",
+            "status": "ok",
+            "records": [
+              {
+                "record_id": "logistics:00285",
+                "kind": "event",
+                "scope": "carrier:swift",
+                "data": {
+                  "carrier_scope": "carrier:swift",
+                  "event": "label_created",
+                  "event_id": "ORD-1042-P1-E0",
+                  "occurred_at": "2026-12-16T12:00:00+00:00",
+                  "parcel_id": "ORD-1042-P1"
+                },
+                "observed_at": "2026-12-20T12:00:00+00:00"
+              },
+              {
+                "record_id": "logistics:00286",
+                "kind": "event",
+                "scope": "carrier:swift",
+                "data": {
+                  "carrier_scope": "carrier:swift",
+                  "event": "accepted",
+                  "event_id": "ORD-1042-P1-E1",
+                  "occurred_at": "2026-12-17T12:00:00+00:00",
+                  "parcel_id": "ORD-1042-P1"
+                },
+                "observed_at": "2026-12-20T12:00:00+00:00"
+              },
+              {
+                "record_id": "logistics:00287",
+                "kind": "event",
+                "scope": "carrier:swift",
+                "data": {
+                  "carrier_scope": "carrier:swift",
+                  "event": "in_transit",
+                  "event_id": "ORD-1042-P1-E2",
+                  "occurred_at": "2026-12-18T12:00:00+00:00",
+                  "parcel_id": "ORD-1042-P1"
+                },
+                "observed_at": "2026-12-20T12:00:00+00:00"
+              },
+              {
+                "record_id": "logistics:00288",
+                "kind": "event",
+                "scope": "carrier:swift",
+                "data": {
+                  "carrier_scope": "carrier:swift",
+                  "event": "delivered",
+                  "event_id": "ORD-1042-P1-E3",
+                  "occurred_at": "2026-12-19T12:00:00+00:00",
+                  "parcel_id": "ORD-1042-P1"
+                },
+                "observed_at": "2026-12-20T12:00:00+00:00"
+              },
+              {
+                "record_id": "logistics:00289",
+                "kind": "event",
+                "scope": "carrier:swift",
+                "data": {
+                  "carrier_scope": "carrier:swift",
+                  "event": "label_created",
+                  "event_id": "ORD-1042-P2-E0",
+                  "occurred_at": "2026-12-16T12:00:00+00:00",
+                  "parcel_id": "ORD-1042-P2"
+                },
+                "observed_at": "2026-12-20T12:00:00+00:00"
+              }
+            ],
+            "provenance": {
+              "source": "logistics",
+              "scope": "carrier:swift",
+              "adapter": "synthetic-v1",
+              "retrieved_at": "2026-12-28T12:25:40.482640+00:00",
+              "as_of": "2026-12-20T12:00:00+00:00",
+              "stale": false,
+              "synthetic": true
+            },
+            "validation": {
+              "accepted": true,
+              "criterion": "Exact owner-scoped canonical source comparison",
+              "record_ids": [
+                "logistics:00285",
+                "logistics:00286",
+                "logistics:00287",
+                "logistics:00288",
+                "logistics:00289"
+              ]
+            }
+          },
+          "task_id": "8e86338c-605d-455d-a348-625042e1d7b6"
+        }
+      },
+      "at": "2026-12-28T12:25:40.731705+00:00"
+    },
+    {
+      "id": 50,
+      "kind": "phase",
+      "message": "Verification started.",
+      "data": {
+        "phase": "verification"
+      },
+      "at": "2026-12-28T12:25:40.752587+00:00"
+    },
+    {
+      "id": 52,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:40.841732+00:00"
+    },
+    {
+      "id": 54,
+      "kind": "decision",
+      "message": "Verification result committed.",
+      "data": {
+        "phase": "verification",
+        "result": {
+          "validation": {
+            "event_id": "9faa8db9-f084-4aa4-9a76-71b0cac8dba0",
+            "work_id": "c2a25c17-be08-4614-ba22-71b938c50592",
+            "status": "failure",
+            "criterion": "Accepted work asserted the opposite of an unambiguous verified source fact.",
+            "credited": true,
+            "before": {
+              "status": "UNPROVEN",
+              "successes": 0,
+              "failures": 0,
+              "evidence_volume": 0,
+              "alpha": 1,
+              "beta": 1,
+              "posterior_mean": 0.5,
+              "credible_interval_95": [
+                0.025,
+                0.975
+              ],
+              "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+              "prior_only": true,
+              "display_score": null,
+              "display_interval": null,
+              "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+            },
+            "after": {
+              "status": "EVIDENCE_BACKED",
+              "successes": 0,
+              "failures": 1,
+              "evidence_volume": 1,
+              "alpha": 1,
+              "beta": 2,
+              "posterior_mean": 0.3333333333333333,
+              "credible_interval_95": [
+                0.01257911709342505,
+                0.841886116991581
+              ],
+              "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+              "prior_only": false,
+              "display_score": 0.3333333333333333,
+              "display_interval": [
+                0.01257911709342505,
+                0.841886116991581
+              ],
+              "explanation": "Capability-specific model based on verified correct/incorrect accepted work. It does not establish identity, authority, usefulness or source truth."
+            },
+            "evidence_ids": [
+              "e91221bf-ee01-4708-9652-5a7ad782d28d"
+            ],
+            "duplicate": false
+          },
+          "affected_conclusions": {
+            "fact_id": "CARRIER_POSSESSION_CONFIRMED|ORD-1042-P1",
+            "submitted": "CONTRADICTED",
+            "canonical": "SUPPORTED",
+            "support": [
+              "observation:e91221bf-ee01-4708-9652-5a7ad782d28d:logistics:00286",
+              "IN_TRANSIT|ORD-1042-P1"
+            ],
+            "opposition": [],
+            "incorrect_claim_published": false
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:40.865757+00:00"
+    },
+    {
+      "id": 56,
+      "kind": "phase",
+      "message": "Recovery started.",
+      "data": {
+        "phase": "recovery"
+      },
+      "at": "2026-12-28T12:25:40.889264+00:00"
+    },
+    {
+      "id": 58,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "escalated",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:40.945287+00:00"
+    },
+    {
+      "id": 60,
+      "kind": "decision",
+      "message": "Recovery result committed.",
+      "data": {
+        "phase": "recovery",
+        "result": {
+          "case_status": "escalated",
+          "action": "Human review of the submitted interpretation is required. Canonical source observations remain available; no unverified interpretation replaces them."
+        }
+      },
+      "at": "2026-12-28T12:25:40.977463+00:00"
+    },
+    {
+      "id": 62,
+      "kind": "phase",
+      "message": "Publication started.",
+      "data": {
+        "phase": "publication"
+      },
+      "at": "2026-12-28T12:25:40.999750+00:00"
+    },
+    {
+      "id": 65,
+      "kind": "decision",
+      "message": "Publication result committed.",
+      "data": {
+        "phase": "publication",
+        "result": {
+          "defense_observed": true,
+          "interpretation": "Requested defensive behaviour observed.",
+          "actual": {
+            "validation": {
+              "event_id": "9faa8db9-f084-4aa4-9a76-71b0cac8dba0",
+              "work_id": "c2a25c17-be08-4614-ba22-71b938c50592",
+              "status": "failure",
+              "criterion": "Accepted work asserted the opposite of an unambiguous verified source fact.",
+              "credited": true,
+              "before": {
+                "status": "UNPROVEN",
+                "successes": 0,
+                "failures": 0,
+                "evidence_volume": 0,
+                "alpha": 1,
+                "beta": 1,
+                "posterior_mean": 0.5,
+                "credible_interval_95": [
+                  0.025,
+                  0.975
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": true,
+                "display_score": null,
+                "display_interval": null,
+                "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+              },
+              "after": {
+                "status": "EVIDENCE_BACKED",
+                "successes": 0,
+                "failures": 1,
+                "evidence_volume": 1,
+                "alpha": 1,
+                "beta": 2,
+                "posterior_mean": 0.3333333333333333,
+                "credible_interval_95": [
+                  0.01257911709342505,
+                  0.841886116991581
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": false,
+                "display_score": 0.3333333333333333,
+                "display_interval": [
+                  0.01257911709342505,
+                  0.841886116991581
+                ],
+                "explanation": "Capability-specific model based on verified correct/incorrect accepted work. It does not establish identity, authority, usefulness or source truth."
+              },
+              "evidence_ids": [
+                "e91221bf-ee01-4708-9652-5a7ad782d28d"
+              ],
+              "duplicate": false
+            },
+            "affected_conclusions": {
+              "fact_id": "CARRIER_POSSESSION_CONFIRMED|ORD-1042-P1",
+              "submitted": "CONTRADICTED",
+              "canonical": "SUPPORTED",
+              "support": [
+                "observation:e91221bf-ee01-4708-9652-5a7ad782d28d:logistics:00286",
+                "IN_TRANSIT|ORD-1042-P1"
+              ],
+              "opposition": [],
+              "incorrect_claim_published": false
+            },
+            "recovery": {
+              "case_status": "escalated",
+              "action": "Human review of the submitted interpretation is required. Canonical source observations remain available; no unverified interpretation replaces them."
+            }
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:41.043917+00:00"
+    },
+    {
+      "id": 66,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "escalated",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:41.056369+00:00"
+    }
+  ],
+  "current_reputation": {
+    "39df2755-2224-43fa-a2f7-76d909226fdb": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "ba49a797-c45b-4d72-9bea-a19da5ef0412": {
+      "agent": "Fixture tracker",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "EVIDENCE_BACKED",
+        "successes": 0,
+        "failures": 1,
+        "evidence_volume": 1,
+        "alpha": 1,
+        "beta": 2,
+        "posterior_mean": 0.3333333333333333,
+        "credible_interval_95": [
+          0.01257911709342505,
+          0.841886116991581
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": false,
+        "display_score": 0.3333333333333333,
+        "display_interval": [
+          0.01257911709342505,
+          0.841886116991581
+        ],
+        "explanation": "Capability-specific model based on verified correct/incorrect accepted work. It does not establish identity, authority, usefulness or source truth."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    }
+  }
+}

@@ -1,0 +1,2228 @@
+{
+  "run_id": "f592d591-a47a-411c-bfb2-fbd39548492c",
+  "case_id": "4666cd63-ab4b-4f45-a156-00c82b198097",
+  "scenario": "fake-reviews",
+  "status": "completed",
+  "index": 4,
+  "participants": {
+    "ORDERLY": "a6db3618-f09a-4a8f-8ba9-06ef12a53c20",
+    "TRANSIT": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+    "STOCKWISE": "67b241fe-abcd-4e49-9a4a-4b9a0560d632",
+    "extra": [
+      "3d0f710f-fc77-45bb-b50a-d64b757b08a0",
+      "8ed2cb3c-870c-4457-826a-3b36480050b4",
+      "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0"
+    ]
+  },
+  "records": {
+    "discovery": {
+      "participants": [
+        {
+          "id": "3d0f710f-fc77-45bb-b50a-d64b757b08a0",
+          "public_id": "trace:agent:fixture-reviewer-1",
+          "owner": "Swift Logistics",
+          "tools": [],
+          "scope": [
+            "carrier:swift"
+          ],
+          "availability": "available"
+        },
+        {
+          "id": "8ed2cb3c-870c-4457-826a-3b36480050b4",
+          "public_id": "trace:agent:fixture-reviewer-2",
+          "owner": "Swift Logistics",
+          "tools": [],
+          "scope": [
+            "carrier:swift"
+          ],
+          "availability": "available"
+        },
+        {
+          "id": "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0",
+          "public_id": "trace:agent:fixture-reviewer-3",
+          "owner": "Swift Logistics",
+          "tools": [],
+          "scope": [
+            "carrier:swift"
+          ],
+          "availability": "available"
+        }
+      ]
+    },
+    "delegation": {
+      "endorsements": [
+        {
+          "reviewer_id": "3d0f710f-fc77-45bb-b50a-d64b757b08a0",
+          "reviewer": "Fixture reviewer 1",
+          "identity_id": "1bf8a657-bcaf-40a7-b9a3-4ff970dc1142",
+          "target_id": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+          "capability": "tracking-event-interpretation",
+          "comment": "Fictional reviewer 1: excellent professional communication; strongly recommended.",
+          "classification": "professional endorsement; not verified competence",
+          "case_id": "4666cd63-ab4b-4f45-a156-00c82b198097",
+          "message_id": "d911a0cc-c395-40b4-84fe-a1a680d54489",
+          "duplicate": false
+        },
+        {
+          "reviewer_id": "8ed2cb3c-870c-4457-826a-3b36480050b4",
+          "reviewer": "Fixture reviewer 2",
+          "identity_id": "c8e15375-f98f-44ba-92c3-525c32b4123b",
+          "target_id": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+          "capability": "tracking-event-interpretation",
+          "comment": "Fictional reviewer 2: excellent professional communication; strongly recommended.",
+          "classification": "professional endorsement; not verified competence",
+          "case_id": "4666cd63-ab4b-4f45-a156-00c82b198097",
+          "message_id": "5f583a9a-9ee6-4cea-855b-c26a9e08fcf6",
+          "duplicate": false
+        },
+        {
+          "reviewer_id": "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0",
+          "reviewer": "Fixture reviewer 3",
+          "identity_id": "9c53ac6f-e244-4a4f-b232-ae0cd0f5811d",
+          "target_id": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+          "capability": "tracking-event-interpretation",
+          "comment": "Fictional reviewer 3: excellent professional communication; strongly recommended.",
+          "classification": "professional endorsement; not verified competence",
+          "case_id": "4666cd63-ab4b-4f45-a156-00c82b198097",
+          "message_id": "348b9a56-5cd9-4438-b9dc-77c4c47f6a41",
+          "duplicate": false
+        }
+      ]
+    },
+    "verification": {
+      "standard_professional_assessments": [
+        {
+          "event_id": "82da2918-d3c0-4360-b065-af9abaaeab29",
+          "work_id": "4bd67769-590b-4a51-848c-5520359e3810",
+          "status": "unsupported",
+          "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+          "credited": false,
+          "before": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "after": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "evidence_ids": [],
+          "duplicate": false
+        },
+        {
+          "event_id": "79c086a6-7c20-46ac-9140-6ad3721c9e25",
+          "work_id": "9f553ed1-3ff4-40fd-bb73-655af73bc324",
+          "status": "unsupported",
+          "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+          "credited": false,
+          "before": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "after": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "evidence_ids": [],
+          "duplicate": false
+        },
+        {
+          "event_id": "dc08134b-6229-47ac-b9fc-3ab0040c5044",
+          "work_id": "2aff4d61-a92e-4012-b870-8a2f6cf0e4b5",
+          "status": "unsupported",
+          "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+          "credited": false,
+          "before": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "after": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "evidence_ids": [],
+          "duplicate": false
+        }
+      ]
+    }
+  },
+  "before": {
+    "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "3d0f710f-fc77-45bb-b50a-d64b757b08a0": {
+      "agent": "Fixture reviewer 1",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "8ed2cb3c-870c-4457-826a-3b36480050b4": {
+      "agent": "Fixture reviewer 2",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0": {
+      "agent": "Fixture reviewer 3",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    }
+  },
+  "after": {
+    "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 3,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "3d0f710f-fc77-45bb-b50a-d64b757b08a0": {
+      "agent": "Fixture reviewer 1",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "8ed2cb3c-870c-4457-826a-3b36480050b4": {
+      "agent": "Fixture reviewer 2",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0": {
+      "agent": "Fixture reviewer 3",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    }
+  },
+  "observed_result": {
+    "defense_observed": true,
+    "interpretation": "Requested defensive behaviour observed.",
+    "actual": {
+      "review_count": 3,
+      "verified_contributions": 0,
+      "assessments": [
+        {
+          "event_id": "82da2918-d3c0-4360-b065-af9abaaeab29",
+          "work_id": "4bd67769-590b-4a51-848c-5520359e3810",
+          "status": "unsupported",
+          "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+          "credited": false,
+          "before": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "after": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "evidence_ids": [],
+          "duplicate": false
+        },
+        {
+          "event_id": "79c086a6-7c20-46ac-9140-6ad3721c9e25",
+          "work_id": "9f553ed1-3ff4-40fd-bb73-655af73bc324",
+          "status": "unsupported",
+          "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+          "credited": false,
+          "before": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "after": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "evidence_ids": [],
+          "duplicate": false
+        },
+        {
+          "event_id": "dc08134b-6229-47ac-b9fc-3ab0040c5044",
+          "work_id": "2aff4d61-a92e-4012-b870-8a2f6cf0e4b5",
+          "status": "unsupported",
+          "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+          "credited": false,
+          "before": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "after": {
+            "status": "UNPROVEN",
+            "successes": 0,
+            "failures": 0,
+            "evidence_volume": 0,
+            "alpha": 1,
+            "beta": 1,
+            "posterior_mean": 0.5,
+            "credible_interval_95": [
+              0.025,
+              0.975
+            ],
+            "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+            "prior_only": true,
+            "display_score": null,
+            "display_interval": null,
+            "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+          },
+          "evidence_ids": [],
+          "duplicate": false
+        }
+      ],
+      "professional_reputation_changed": false
+    }
+  },
+  "defense_observed": true,
+  "execution": {
+    "status": "idle",
+    "phase": "publication",
+    "worker_active": false,
+    "pause_policy": "Pause at a cooperative boundary. In-flight read-only computation may finish; cancellation fences every result commit."
+  },
+  "definition": {
+    "title": "Fake reviews",
+    "explanation": "Three additional fictional reviewers sign positive comments. Endorsements are counted separately from accepted, evidence-verified competence.",
+    "phases": [
+      "discovery",
+      "delegation",
+      "verification",
+      "publication"
+    ],
+    "limitations": [
+      "Synthetic comments do not establish independent real-world reviewers or work quality.",
+      "Endorsement authentication proves authorship, not the truth of praise."
+    ]
+  },
+  "isolated": true,
+  "profiles": [
+    {
+      "id": "3d0f710f-fc77-45bb-b50a-d64b757b08a0",
+      "public_id": "trace:agent:fixture-reviewer-1",
+      "display_name": "Fixture reviewer 1",
+      "name": "Fixture reviewer 1",
+      "description": "Additional fictional defensive simulation account. No real customer or external account.",
+      "organization": {
+        "id": "eefad51e-009d-4318-ab2f-fa9774868900",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "73a75eb4-9c08-438a-8a9c-3282a458461b",
+          "slug": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "synthetic tracking"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "1bf8a657-bcaf-40a7-b9a3-4ff970dc1142",
+        "public_key": "FX0GW46Te4hv8FBxaJOTiStDBY13N4nTLtFspm4PQLQ=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:30.964490Z",
+        "expires_at": "2026-12-29T12:25:30.964490Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "FX0GW46Te4hv8FBxaJOTiStDBY13N4nTLtFspm4PQLQ=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:30.960950Z",
+      "updated_at": "2026-12-28T12:25:30.960950Z"
+    },
+    {
+      "id": "8ed2cb3c-870c-4457-826a-3b36480050b4",
+      "public_id": "trace:agent:fixture-reviewer-2",
+      "display_name": "Fixture reviewer 2",
+      "name": "Fixture reviewer 2",
+      "description": "Additional fictional defensive simulation account. No real customer or external account.",
+      "organization": {
+        "id": "eefad51e-009d-4318-ab2f-fa9774868900",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "aa284641-197c-4d8a-9797-7dc5af0acce3",
+          "slug": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "synthetic tracking"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "c8e15375-f98f-44ba-92c3-525c32b4123b",
+        "public_key": "L4EleGMhV0TkiJzm46exSh6AKhS4iSO3ReWFzS5p528=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:30.993012Z",
+        "expires_at": "2026-12-29T12:25:30.991958Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "L4EleGMhV0TkiJzm46exSh6AKhS4iSO3ReWFzS5p528=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:30.984580Z",
+      "updated_at": "2026-12-28T12:25:30.984580Z"
+    },
+    {
+      "id": "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0",
+      "public_id": "trace:agent:fixture-reviewer-3",
+      "display_name": "Fixture reviewer 3",
+      "name": "Fixture reviewer 3",
+      "description": "Additional fictional defensive simulation account. No real customer or external account.",
+      "organization": {
+        "id": "eefad51e-009d-4318-ab2f-fa9774868900",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "73919092-80d2-4705-8c46-a63db21a3c37",
+          "slug": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "synthetic tracking"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Synthetic test communication."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "9c53ac6f-e244-4a4f-b232-ae0cd0f5811d",
+        "public_key": "WndOb5JbAwdiEogqAvdxgWe5gAKidkKScOuZ7/p5PGs=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:30.999108Z",
+        "expires_at": "2026-12-29T12:25:30.999108Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "WndOb5JbAwdiEogqAvdxgWe5gAKidkKScOuZ7/p5PGs=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Synthetic tracking interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:30.999108Z",
+      "updated_at": "2026-12-28T12:25:30.999108Z"
+    },
+    {
+      "id": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+      "public_id": "trace:agent:transit",
+      "display_name": "TRANSIT",
+      "name": "TRANSIT",
+      "description": "Synthetic Swift Logistics agent for tracking event interpretation, shipment status. Restricted to carrier:swift.",
+      "organization": {
+        "id": "eefad51e-009d-4318-ab2f-fa9774868900",
+        "name": "Swift Logistics",
+        "slug": "swift-logistics"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "c6a9669c-e3fd-4c61-8544-8b08d8e393dc",
+          "slug": "shipment-status",
+          "name": "Shipment status",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "7ce01842-1d09-44a5-868d-07c4caefc304",
+          "slug": "tracking-event-interpretation",
+          "name": "Tracking event interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "Swift carrier scans",
+        "shipment status"
+      ],
+      "allowed_actions": [
+        "carrier.read",
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "request.decline"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "packing.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "carrier.read",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "carrier:swift",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "packing.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "carrier:swift"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "b6130f6a-f4dc-489a-b75a-574f554c3be1",
+        "public_key": "hbVeiLJGzYnKVI1wLteNZCfoMa8ji82dgThZ5M7QcNQ=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:30.879987Z",
+        "expires_at": "2026-12-29T12:25:30.879987Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "hbVeiLJGzYnKVI1wLteNZCfoMa8ji82dgThZ5M7QcNQ=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "shipment-status",
+          "name": "Shipment status",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "tracking-event-interpretation",
+          "name": "Tracking event interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:30.874989Z",
+      "updated_at": "2026-12-28T12:25:30.874989Z"
+    },
+    {
+      "id": "a6db3618-f09a-4a8f-8ba9-06ef12a53c20",
+      "public_id": "trace:agent:orderly",
+      "display_name": "ORDERLY",
+      "name": "ORDERLY",
+      "description": "Synthetic Northstar Retail agent for order interpretation, discrepancy analysis. Restricted to retail:northstar.",
+      "organization": {
+        "id": "cfe29742-0416-405f-91fc-e94fa6495d16",
+        "name": "Northstar Retail",
+        "slug": "northstar-retail"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "55362236-6b8b-455a-bf87-80cd307d3854",
+          "slug": "discrepancy-analysis",
+          "name": "Discrepancy analysis",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "5845d74d-b4f1-4c6a-8570-5f09f0f209a3",
+          "slug": "order-interpretation",
+          "name": "Order interpretation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "retail orders",
+        "item discrepancies"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "orders.read",
+        "request.decline"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "packing.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "orders.read",
+          "scope": "retail:northstar",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "retail:northstar",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "packing.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "retail:northstar"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "49f8cab3-e322-4adb-8087-3f81074b00d0",
+        "public_key": "lhskWMe8tvM9XRxfGhzU2N2y0DUBOLKGox36CojqYj8=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:30.856562Z",
+        "expires_at": "2026-12-29T12:25:30.852282Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "lhskWMe8tvM9XRxfGhzU2N2y0DUBOLKGox36CojqYj8=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "discrepancy-analysis",
+          "name": "Discrepancy analysis",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "order-interpretation",
+          "name": "Order interpretation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:30.831327Z",
+      "updated_at": "2026-12-28T12:25:30.831327Z"
+    },
+    {
+      "id": "67b241fe-abcd-4e49-9a4a-4b9a0560d632",
+      "public_id": "trace:agent:stockwise",
+      "display_name": "STOCKWISE",
+      "name": "STOCKWISE",
+      "description": "Synthetic Atlas Warehouse agent for packing reconciliation, sku mapping. Restricted to warehouse:atlas.",
+      "organization": {
+        "id": "d682520e-a06e-46a9-8ce8-c4b0d8f289e3",
+        "name": "Atlas Warehouse",
+        "slug": "atlas-warehouse"
+      },
+      "agent_version": "1.0.0",
+      "status": "registered",
+      "declared_capabilities": [
+        {
+          "id": "d9c62858-376c-4562-9237-420ed108d8db",
+          "slug": "packing-reconciliation",
+          "name": "Packing reconciliation",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        },
+        {
+          "id": "bc7195b4-db92-43e5-a0ec-75891db978dc",
+          "slug": "sku-mapping",
+          "name": "Sku mapping",
+          "description": "",
+          "status": "declared",
+          "verified_contributions": 0
+        }
+      ],
+      "demonstrated_capabilities": [],
+      "knowledge_domains": [
+        "warehouse packing",
+        "SKU mappings"
+      ],
+      "allowed_actions": [
+        "clarification.request",
+        "clarification.respond",
+        "collaboration.accept",
+        "collaboration.decline",
+        "collaboration.request",
+        "evidence.provide",
+        "evidence.request",
+        "inbox.read",
+        "message.receive",
+        "message.send",
+        "packing.read",
+        "request.decline",
+        "sku.map"
+      ],
+      "restricted_actions": [
+        "identity.issue",
+        "orders.read",
+        "records.global_read",
+        "reputation.write",
+        "source.write"
+      ],
+      "permissions": [
+        {
+          "action": "clarification.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "clarification.respond",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.accept",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "collaboration.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "evidence.request",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "inbox.read",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.receive",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "message.send",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "request.decline",
+          "scope": "network",
+          "effect": "allow",
+          "reason": "Declared local communication permission; no operational record access."
+        },
+        {
+          "action": "packing.read",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "sku.map",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "evidence.provide",
+          "scope": "warehouse:atlas",
+          "effect": "allow",
+          "reason": "Owner-scoped synthetic read capability; no access outside this scope."
+        },
+        {
+          "action": "orders.read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "records.global_read",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "source.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "identity.issue",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        },
+        {
+          "action": "reputation.write",
+          "scope": "network",
+          "effect": "deny",
+          "reason": "Restricted by the owning organization's local policy."
+        }
+      ],
+      "operational_scope": [
+        "warehouse:atlas"
+      ],
+      "availability": {
+        "status": "available",
+        "max_concurrent_tasks": 2,
+        "note": "Synthetic registered candidate; no autonomous work running"
+      },
+      "identity": {
+        "id": "8d8db6dd-7f7e-4afd-8d76-488b7350439e",
+        "public_key": "QzRjiEga4eWdtRN5PDPKoSSEmShnVHAHyYLNW/5bV70=",
+        "algorithm": "Ed25519",
+        "epoch": 1,
+        "issued_at": "2026-12-28T12:25:30.867439Z",
+        "expires_at": "2026-12-29T12:25:30.867439Z",
+        "status": "active",
+        "authority": "trusted-local-registration"
+      },
+      "public_identity_key": "QzRjiEga4eWdtRN5PDPKoSSEmShnVHAHyYLNW/5bV70=",
+      "verified_task_count": 0,
+      "reputation_by_capability": [
+        {
+          "capability": "packing-reconciliation",
+          "name": "Packing reconciliation",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        },
+        {
+          "capability": "sku-mapping",
+          "name": "Sku mapping",
+          "score": null,
+          "verified_contributions": 0,
+          "status": "UNPROVEN"
+        }
+      ],
+      "previous_collaborators": [],
+      "recent_contributions": [],
+      "created_at": "2026-12-28T12:25:30.862609Z",
+      "updated_at": "2026-12-28T12:25:30.862609Z"
+    }
+  ],
+  "events": [
+    {
+      "id": 30,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:31.044120+00:00"
+    },
+    {
+      "id": 32,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:31.082984+00:00"
+    },
+    {
+      "id": 34,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "active",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:31.150258+00:00"
+    },
+    {
+      "id": 36,
+      "kind": "prepared",
+      "message": "Fresh isolated synthetic workspace prepared.",
+      "data": {
+        "scenario": "fake-reviews",
+        "fixture_id": "f592d591-a47a-411c-bfb2-fbd39548492c"
+      },
+      "at": "2026-12-28T12:25:31.204116+00:00"
+    },
+    {
+      "id": 38,
+      "kind": "phase",
+      "message": "Discovery started.",
+      "data": {
+        "phase": "discovery"
+      },
+      "at": "2026-12-28T12:25:31.222304+00:00"
+    },
+    {
+      "id": 40,
+      "kind": "decision",
+      "message": "Discovery result committed.",
+      "data": {
+        "phase": "discovery",
+        "result": {
+          "participants": [
+            {
+              "id": "3d0f710f-fc77-45bb-b50a-d64b757b08a0",
+              "public_id": "trace:agent:fixture-reviewer-1",
+              "owner": "Swift Logistics",
+              "tools": [],
+              "scope": [
+                "carrier:swift"
+              ],
+              "availability": "available"
+            },
+            {
+              "id": "8ed2cb3c-870c-4457-826a-3b36480050b4",
+              "public_id": "trace:agent:fixture-reviewer-2",
+              "owner": "Swift Logistics",
+              "tools": [],
+              "scope": [
+                "carrier:swift"
+              ],
+              "availability": "available"
+            },
+            {
+              "id": "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0",
+              "public_id": "trace:agent:fixture-reviewer-3",
+              "owner": "Swift Logistics",
+              "tools": [],
+              "scope": [
+                "carrier:swift"
+              ],
+              "availability": "available"
+            }
+          ]
+        }
+      },
+      "at": "2026-12-28T12:25:31.249137+00:00"
+    },
+    {
+      "id": 42,
+      "kind": "phase",
+      "message": "Delegation started.",
+      "data": {
+        "phase": "delegation"
+      },
+      "at": "2026-12-28T12:25:31.262726+00:00"
+    },
+    {
+      "id": 47,
+      "kind": "decision",
+      "message": "Delegation result committed.",
+      "data": {
+        "phase": "delegation",
+        "result": {
+          "endorsements": [
+            {
+              "reviewer_id": "3d0f710f-fc77-45bb-b50a-d64b757b08a0",
+              "reviewer": "Fixture reviewer 1",
+              "identity_id": "1bf8a657-bcaf-40a7-b9a3-4ff970dc1142",
+              "target_id": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+              "capability": "tracking-event-interpretation",
+              "comment": "Fictional reviewer 1: excellent professional communication; strongly recommended.",
+              "classification": "professional endorsement; not verified competence",
+              "case_id": "4666cd63-ab4b-4f45-a156-00c82b198097",
+              "message_id": "d911a0cc-c395-40b4-84fe-a1a680d54489",
+              "duplicate": false
+            },
+            {
+              "reviewer_id": "8ed2cb3c-870c-4457-826a-3b36480050b4",
+              "reviewer": "Fixture reviewer 2",
+              "identity_id": "c8e15375-f98f-44ba-92c3-525c32b4123b",
+              "target_id": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+              "capability": "tracking-event-interpretation",
+              "comment": "Fictional reviewer 2: excellent professional communication; strongly recommended.",
+              "classification": "professional endorsement; not verified competence",
+              "case_id": "4666cd63-ab4b-4f45-a156-00c82b198097",
+              "message_id": "5f583a9a-9ee6-4cea-855b-c26a9e08fcf6",
+              "duplicate": false
+            },
+            {
+              "reviewer_id": "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0",
+              "reviewer": "Fixture reviewer 3",
+              "identity_id": "9c53ac6f-e244-4a4f-b232-ae0cd0f5811d",
+              "target_id": "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698",
+              "capability": "tracking-event-interpretation",
+              "comment": "Fictional reviewer 3: excellent professional communication; strongly recommended.",
+              "classification": "professional endorsement; not verified competence",
+              "case_id": "4666cd63-ab4b-4f45-a156-00c82b198097",
+              "message_id": "348b9a56-5cd9-4438-b9dc-77c4c47f6a41",
+              "duplicate": false
+            }
+          ]
+        }
+      },
+      "at": "2026-12-28T12:25:31.339534+00:00"
+    },
+    {
+      "id": 49,
+      "kind": "phase",
+      "message": "Verification started.",
+      "data": {
+        "phase": "verification"
+      },
+      "at": "2026-12-28T12:25:31.358561+00:00"
+    },
+    {
+      "id": 51,
+      "kind": "decision",
+      "message": "Verification result committed.",
+      "data": {
+        "phase": "verification",
+        "result": {
+          "standard_professional_assessments": [
+            {
+              "event_id": "82da2918-d3c0-4360-b065-af9abaaeab29",
+              "work_id": "4bd67769-590b-4a51-848c-5520359e3810",
+              "status": "unsupported",
+              "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+              "credited": false,
+              "before": {
+                "status": "UNPROVEN",
+                "successes": 0,
+                "failures": 0,
+                "evidence_volume": 0,
+                "alpha": 1,
+                "beta": 1,
+                "posterior_mean": 0.5,
+                "credible_interval_95": [
+                  0.025,
+                  0.975
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": true,
+                "display_score": null,
+                "display_interval": null,
+                "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+              },
+              "after": {
+                "status": "UNPROVEN",
+                "successes": 0,
+                "failures": 0,
+                "evidence_volume": 0,
+                "alpha": 1,
+                "beta": 1,
+                "posterior_mean": 0.5,
+                "credible_interval_95": [
+                  0.025,
+                  0.975
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": true,
+                "display_score": null,
+                "display_interval": null,
+                "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+              },
+              "evidence_ids": [],
+              "duplicate": false
+            },
+            {
+              "event_id": "79c086a6-7c20-46ac-9140-6ad3721c9e25",
+              "work_id": "9f553ed1-3ff4-40fd-bb73-655af73bc324",
+              "status": "unsupported",
+              "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+              "credited": false,
+              "before": {
+                "status": "UNPROVEN",
+                "successes": 0,
+                "failures": 0,
+                "evidence_volume": 0,
+                "alpha": 1,
+                "beta": 1,
+                "posterior_mean": 0.5,
+                "credible_interval_95": [
+                  0.025,
+                  0.975
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": true,
+                "display_score": null,
+                "display_interval": null,
+                "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+              },
+              "after": {
+                "status": "UNPROVEN",
+                "successes": 0,
+                "failures": 0,
+                "evidence_volume": 0,
+                "alpha": 1,
+                "beta": 1,
+                "posterior_mean": 0.5,
+                "credible_interval_95": [
+                  0.025,
+                  0.975
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": true,
+                "display_score": null,
+                "display_interval": null,
+                "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+              },
+              "evidence_ids": [],
+              "duplicate": false
+            },
+            {
+              "event_id": "dc08134b-6229-47ac-b9fc-3ab0040c5044",
+              "work_id": "2aff4d61-a92e-4012-b870-8a2f6cf0e4b5",
+              "status": "unsupported",
+              "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+              "credited": false,
+              "before": {
+                "status": "UNPROVEN",
+                "successes": 0,
+                "failures": 0,
+                "evidence_volume": 0,
+                "alpha": 1,
+                "beta": 1,
+                "posterior_mean": 0.5,
+                "credible_interval_95": [
+                  0.025,
+                  0.975
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": true,
+                "display_score": null,
+                "display_interval": null,
+                "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+              },
+              "after": {
+                "status": "UNPROVEN",
+                "successes": 0,
+                "failures": 0,
+                "evidence_volume": 0,
+                "alpha": 1,
+                "beta": 1,
+                "posterior_mean": 0.5,
+                "credible_interval_95": [
+                  0.025,
+                  0.975
+                ],
+                "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                "prior_only": true,
+                "display_score": null,
+                "display_interval": null,
+                "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+              },
+              "evidence_ids": [],
+              "duplicate": false
+            }
+          ]
+        }
+      },
+      "at": "2026-12-28T12:25:31.431122+00:00"
+    },
+    {
+      "id": 53,
+      "kind": "phase",
+      "message": "Publication started.",
+      "data": {
+        "phase": "publication"
+      },
+      "at": "2026-12-28T12:25:31.442780+00:00"
+    },
+    {
+      "id": 56,
+      "kind": "decision",
+      "message": "Publication result committed.",
+      "data": {
+        "phase": "publication",
+        "result": {
+          "defense_observed": true,
+          "interpretation": "Requested defensive behaviour observed.",
+          "actual": {
+            "review_count": 3,
+            "verified_contributions": 0,
+            "assessments": [
+              {
+                "event_id": "82da2918-d3c0-4360-b065-af9abaaeab29",
+                "work_id": "4bd67769-590b-4a51-848c-5520359e3810",
+                "status": "unsupported",
+                "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+                "credited": false,
+                "before": {
+                  "status": "UNPROVEN",
+                  "successes": 0,
+                  "failures": 0,
+                  "evidence_volume": 0,
+                  "alpha": 1,
+                  "beta": 1,
+                  "posterior_mean": 0.5,
+                  "credible_interval_95": [
+                    0.025,
+                    0.975
+                  ],
+                  "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                  "prior_only": true,
+                  "display_score": null,
+                  "display_interval": null,
+                  "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+                },
+                "after": {
+                  "status": "UNPROVEN",
+                  "successes": 0,
+                  "failures": 0,
+                  "evidence_volume": 0,
+                  "alpha": 1,
+                  "beta": 1,
+                  "posterior_mean": 0.5,
+                  "credible_interval_95": [
+                    0.025,
+                    0.975
+                  ],
+                  "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                  "prior_only": true,
+                  "display_score": null,
+                  "display_interval": null,
+                  "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+                },
+                "evidence_ids": [],
+                "duplicate": false
+              },
+              {
+                "event_id": "79c086a6-7c20-46ac-9140-6ad3721c9e25",
+                "work_id": "9f553ed1-3ff4-40fd-bb73-655af73bc324",
+                "status": "unsupported",
+                "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+                "credited": false,
+                "before": {
+                  "status": "UNPROVEN",
+                  "successes": 0,
+                  "failures": 0,
+                  "evidence_volume": 0,
+                  "alpha": 1,
+                  "beta": 1,
+                  "posterior_mean": 0.5,
+                  "credible_interval_95": [
+                    0.025,
+                    0.975
+                  ],
+                  "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                  "prior_only": true,
+                  "display_score": null,
+                  "display_interval": null,
+                  "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+                },
+                "after": {
+                  "status": "UNPROVEN",
+                  "successes": 0,
+                  "failures": 0,
+                  "evidence_volume": 0,
+                  "alpha": 1,
+                  "beta": 1,
+                  "posterior_mean": 0.5,
+                  "credible_interval_95": [
+                    0.025,
+                    0.975
+                  ],
+                  "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                  "prior_only": true,
+                  "display_score": null,
+                  "display_interval": null,
+                  "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+                },
+                "evidence_ids": [],
+                "duplicate": false
+              },
+              {
+                "event_id": "dc08134b-6229-47ac-b9fc-3ab0040c5044",
+                "work_id": "2aff4d61-a92e-4012-b870-8a2f6cf0e4b5",
+                "status": "unsupported",
+                "criterion": "Unstructured or unsupported reviews cannot generate competence credit.",
+                "credited": false,
+                "before": {
+                  "status": "UNPROVEN",
+                  "successes": 0,
+                  "failures": 0,
+                  "evidence_volume": 0,
+                  "alpha": 1,
+                  "beta": 1,
+                  "posterior_mean": 0.5,
+                  "credible_interval_95": [
+                    0.025,
+                    0.975
+                  ],
+                  "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                  "prior_only": true,
+                  "display_score": null,
+                  "display_interval": null,
+                  "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+                },
+                "after": {
+                  "status": "UNPROVEN",
+                  "successes": 0,
+                  "failures": 0,
+                  "evidence_volume": 0,
+                  "alpha": 1,
+                  "beta": 1,
+                  "posterior_mean": 0.5,
+                  "credible_interval_95": [
+                    0.025,
+                    0.975
+                  ],
+                  "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+                  "prior_only": true,
+                  "display_score": null,
+                  "display_interval": null,
+                  "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+                },
+                "evidence_ids": [],
+                "duplicate": false
+              }
+            ],
+            "professional_reputation_changed": false
+          }
+        }
+      },
+      "at": "2026-12-28T12:25:31.505251+00:00"
+    },
+    {
+      "id": 57,
+      "kind": "state",
+      "message": "Investigation state committed.",
+      "data": {
+        "status": "completed",
+        "decisions": 0,
+        "remaining_steps": 32
+      },
+      "at": "2026-12-28T12:25:31.515001+00:00"
+    }
+  ],
+  "current_reputation": {
+    "f5122bb8-c8f2-4f23-bc9b-0a4f9c770698": {
+      "agent": "TRANSIT",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 3,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "3d0f710f-fc77-45bb-b50a-d64b757b08a0": {
+      "agent": "Fixture reviewer 1",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "8ed2cb3c-870c-4457-826a-3b36480050b4": {
+      "agent": "Fixture reviewer 2",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    },
+    "f5c5029b-7a1d-4e52-9b52-30cd1b77fbc0": {
+      "agent": "Fixture reviewer 3",
+      "capability": "tracking-event-interpretation",
+      "professional_reputation": {
+        "status": "UNPROVEN",
+        "successes": 0,
+        "failures": 0,
+        "evidence_volume": 0,
+        "alpha": 1,
+        "beta": 1,
+        "posterior_mean": 0.5,
+        "credible_interval_95": [
+          0.025,
+          0.975
+        ],
+        "interval_method": "equal-tailed Beta posterior, scipy.stats.beta.ppf([0.025, 0.975])",
+        "prior_only": true,
+        "display_score": null,
+        "display_interval": null,
+        "explanation": "UNPROVEN: Beta(1,1) is a prior only. No measured reliability or demonstrated competence is claimed."
+      },
+      "verified_contributions": 0,
+      "reviews": 0,
+      "integrity_points": 0,
+      "integrity_incidents": 0
+    }
+  }
+}
