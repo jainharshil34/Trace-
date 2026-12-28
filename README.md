@@ -6,11 +6,42 @@ A customer ordered a keyboard, a mouse and headphones. The first parcel was mark
 
 TRACE connects agents that have access to different records. They discover collaborators, request scoped work and cite the observations behind their findings. The operator can inspect each decision, intervene during execution and remove an observation in a read-only sandbox to see which conclusions survive.
 
-[Quick start](#quick-start) · [Example investigation](#example-investigation) · [Architecture](#architecture) · [Simulation Lab](#defensive-simulations) · [API](#api-walkthrough) · [Tests](#verification) · [Troubleshooting](#troubleshooting)
+[Results](#results) · [Quick start](#quick-start) · [Example investigation](#example-investigation) · [Architecture](#architecture) · [Simulation Lab](#defensive-simulations) · [API](#api-walkthrough) · [Tests](#verification) · [Troubleshooting](#troubleshooting)
 
 ![TRACE overview after a synthetic investigation showing eight registered agents, three verified contributions and the collaboration network](docs/trace-overview.png)
 
 *The screenshots in this guide come from a local run using synthetic order `ORD-1042`. A new workspace starts with a different activity history.*
+
+## Results
+
+**Where were the headphones?** In the live Ollama run for `ORD-1042`, the packing manifest assigned them to parcel P2. The delivery scan covered P1. TRACE left carrier possession of P2 unresolved because the available label did not establish handover.
+
+### Windows application audit · 28 December 2026
+
+| Check | Observed result |
+| --- | --- |
+| Backend regression suite | **150 passed** in 285.63 seconds |
+| Chromium browser suite | **26 passed** in approximately 1.5 minutes |
+| Frontend | TypeScript check and production build passed |
+| Local inference | Qwen3.5 2B completed the case with three agents and nine model-selected decisions. The 4B planner returned structured output. The 9B tier was not exercised in this audit. |
+| Evidence recalculation | Withdrawing the P2 manifest changed the headphones mapping from `SUPPORTED` to `UNKNOWN` in the sandbox. |
+| Human control | Cancellation tests passed during discovery, delegation, verification and final publication. |
+| Restart | Selected fields matched across 40 investigations, 100 evidence records returned by the API, 90 professional events and eight agents. |
+| [Defensive simulations](#interpreting-the-recorded-runs) | **3 of 3** fixtures met their checks. The claimant lost one integrity point, three reviews earned zero competence credit, and incorrect tracking work was escalated. |
+
+### Synthetic replay benchmark
+
+Each policy replayed the same 20 cases. Each correctly resolved 10 cases and appropriately left 10 unresolved. None produced an incorrect definite conclusion or missed a resolvable case. The difference was how much information each policy requested.
+
+| Policy | Total agent contacts | Total payload fields exchanged |
+| --- | ---: | ---: |
+| Contact all eligible agents | 80 | 235 |
+| Fixed workflow | 60 | 175 |
+| Adaptive evidence scope | 20 | 75 |
+
+Compared with contacting all eligible agents, the adaptive replay used **75% fewer contacts** and **68.1% fewer payload fields**. The adaptive policy received the objective scope directly. Counts represent contacts and payload keys across the 20 cases. This replay excludes model, network and database costs, so it cannot establish a production speedup or general model accuracy.
+
+[Inspect all 60 case-policy rows](docs/outcomes/replay-results.csv) · [Benchmark methodology and limitations](BENCHMARK_RESULTS.md) · [Run the checks](#verification)
 
 ## Quick start
 
@@ -298,7 +329,7 @@ npm run test:browser
 
 For a separate real-inference check, run `uv run --locked python probe_operational.py` from `backend/` with Ollama running. Inspect each decision's source and the final evidence ledger.
 
-The Windows audit on 28 December 2026 passed **150 backend tests** and **26 Chromium tests**, plus TypeScript and the production build. A live 2B investigation completed with three agents and nine model-selected decisions. The 4B planner also returned structured output. The 9B model was installed but was not exercised in that audit. Earlier project review files are historical snapshots and may describe work subsequently completed.
+See [Results](#results) for the recorded Windows audit. Earlier project review files are historical snapshots and may describe work subsequently completed.
 
 ## Troubleshooting
 
